@@ -1,4 +1,4 @@
-# Those are tips about tags
+# Tags
 
 gostatic tries to be agnostic about structure of your site, so that you can build sites of various types, but some things are hard to implement without having any support.
 
