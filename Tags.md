@@ -1,5 +1,3 @@
-# Tags
-
 gostatic tries to be agnostic about structure of your site, so that you can build sites of various types, but some things are hard to implement without having any support.
 
 Tags are one such thing. Usual way of implementing tags for your site is processing your pages with `tags` processor, which reads your tags from `tags: a, b, c` page configuration, and renders one page for each collected tag.
