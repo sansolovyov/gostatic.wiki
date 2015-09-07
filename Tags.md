@@ -25,7 +25,7 @@ This means that each tag in your markdown file will generate a page `tags/<name>
 Total amount of pages: {{ .Len }}
 
   {{ range . }}
-- [{{ .Title }}](/{{ .Url }})
+- [{{ .Title }}]({{ $.Rel .Url }})
   {{ end }}
 {{ end }}
 {{end}}
